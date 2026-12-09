@@ -2,11 +2,7 @@
 
 **An IoT-based wearable system for elderly health monitoring, fall detection, GPS tracking and emergency alerts.**
 
-\<p align="center">   \<img src="website/images/project-banner.png" alt="Smart Health Monitoring Wristband" width="800"> \</p>
-
-\<p align="center">   \<b>University of Peradeniya | Faculty of Engineering | Department of Computer Engineering\</b> \</p>
-
----
+University of Peradeniya | Faculty of Engineering | Department of Computer Engineering
 
 ## 1. Introduction
 
