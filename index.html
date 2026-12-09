@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ELDERCARE | Smart Health Monitoring Wristband</title>
+
+    <meta name="description"
+        content="An IoT-based smart health monitoring and safety wristband for elderly people, developed at the University of Peradeniya.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon"><i data-lucide="activity"></i></span>
+            ELDERCARE
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#architecture">How it works</a>
+            <a href="#technology">Technology</a>
+            <a href="#team">Team</a>
+        </nav>
+
+        <a href="#about" class="nav-button">Explore Project <i data-lucide="arrow-up-right"></i></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <i data-lucide="menu"></i>
+        </button>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    COMPUTER ENGINEERING PROJECT
+                </div>
+
+                <h1>
+                    Caring for lives.<br>
+                    <span>Powered by technology.</span>
+                </h1>
+
+                <p class="hero-description">
+                    A proposed wearable health-monitoring and safety system
+                    designed to support older adults through vital-sign tracking,
+                    fall detection, location awareness and emergency alerts.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#about" class="primary-button">
+                        Discover the Project
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+
+                    <a href="https://github.com/Chamod-Harshana/e22-smart-health-monitoring-wristband" target="_blank"
+                        rel="noopener noreferrer" class="secondary-button">
+                        <i data-lucide="github"></i>
+                        View Repository
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <i data-lucide="graduation-cap"></i>
+                    University of Peradeniya · Department of Computer Engineering
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-glow"></div>
+
+                <figure class="image-placeholder">
+                    <img src="images/eldercare-wristband.png" alt="Smart health monitoring wristband"
+                        class="wristband-image">
+                    <figcaption>Concept visual · smart health monitoring wristband</figcaption>
+                </figure>
+
+                <div class="floating-card heart-card">
+                    <div class="card-icon"><i data-lucide="heart-pulse"></i></div>
+                    <div>
+                        <small>Health monitoring</small>
+                        <strong>Vital Signs</strong>
+                    </div>
+                </div>
+
+                <div class="floating-card safety-card">
+                    <div class="card-icon"><i data-lucide="shield-check"></i></div>
+                    <div>
+                        <small>Safety system</small>
+                        <strong>Fall Detection</strong>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT INTRODUCTION -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading">
+                <span class="section-label">01 — ABOUT THE PROJECT</span>
+                <h2>Technology with a <span>human purpose.</span></h2>
+                <p>
+                    Empowering elderly individuals to live more safely and
+                    independently while keeping their caregivers informed.
+                </p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+                    <h3>The challenge we aim to solve</h3>
+
+                    <p>
+                        Elderly people, especially those living alone, may face
+                        health emergencies, accidental falls and difficulties
+                        receiving immediate assistance.
+                    </p>
+
+                    <p>
+                        Our proposed solution combines wearable sensors,
+                        embedded systems, mobile technology and cloud services
+                        into one connected safety platform.
+                    </p>
+
+                    <a href="#features" class="text-link">
+                        Explore our features <i data-lucide="arrow-up-right"></i>
+                    </a>
+                </div>
+
+                <figure class="about-photo">
+                    <img src="images/caregiver-support.png" alt="A caregiver gently supporting an older adult wearing the proposed wristband">
+                    <figcaption>Designed to support connection between older adults and caregivers.</figcaption>
+                </figure>
+
+                <div class="objectives-card">
+                    <span class="section-label">OUR MAIN OBJECTIVES</span>
+
+                    <div class="objective">
+                        <i data-lucide="heart-pulse"></i>
+                        <span>Monitor vital health parameters</span>
+                    </div>
+
+                    <div class="objective">
+                        <i data-lucide="activity"></i>
+                        <span>Automatically detect potential falls</span>
+                    </div>
+
+                    <div class="objective">
+                        <i data-lucide="map-pin"></i>
+                        <span>Track locations and safe zones</span>
+                    </div>
+
+                    <div class="objective">
+                        <i data-lucide="bell-ring"></i>
+                        <span>Notify caregivers during emergencies</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="section features-section" id="features">
+
+            <div class="section-heading centered">
+                <span class="section-label">02 — KEY FEATURES</span>
+                <h2>Designed for <span>care and safety.</span></h2>
+                <p>
+                    Four major capabilities form the foundation of our
+                    proposed smart wristband.
+                </p>
+            </div>
+
+            <div class="features-grid">
+
+                <article class="feature-card">
+                    <img class="feature-image" src="images/health-app-dashboard.png" alt="Illustrative health monitoring dashboard on a smartphone">
+                    <div class="feature-icon blue"><i data-lucide="heart-pulse"></i></div>
+                    <span class="feature-number">01</span>
+                    <h3>Health Monitoring</h3>
+                    <p>
+                        Monitor heart rate, blood oxygen saturation and
+                        estimated blood pressure using wearable sensors.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <img class="feature-image" src="images/wristband-on-elderly-wrist.png" alt="The wristband worn by an older adult">
+                    <div class="feature-icon purple"><i data-lucide="activity"></i></div>
+                    <span class="feature-number">02</span>
+                    <h3>Fall Detection</h3>
+                    <p>
+                        Identify potential falls using accelerometer and
+                        gyroscope measurements.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <img class="feature-image" src="images/system-architecture-visual.png" alt="Concept illustration connecting a wristband, mobile app and cloud services">
+                    <div class="feature-icon green"><i data-lucide="map-pin"></i></div>
+                    <span class="feature-number">03</span>
+                    <h3>GPS & Geofencing</h3>
+                    <p>
+                        Monitor the wearer's location and notify caregivers
+                        when predefined safe-zone boundaries are crossed.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <img class="feature-image" src="images/caregiver-support.png" alt="Caregiver supporting an older adult wearing a monitoring wristband">
+                    <div class="feature-icon orange"><i data-lucide="bell-ring"></i></div>
+                    <span class="feature-number">04</span>
+                    <h3>Emergency Alerts</h3>
+                    <p>
+                        Provide SOS functionality and automatic notifications
+                        to registered caregivers.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ARCHITECTURE -->
+        <section class="section architecture-section" id="architecture">
+
+            <div class="section-heading centered">
+                <span class="section-label">03 — SYSTEM ARCHITECTURE</span>
+                <h2>Three components. <span>One connected system.</span></h2>
+                <p>
+                    Our proposed solution combines embedded hardware,
+                    mobile software and cloud infrastructure.
+                </p>
+            </div>
+
+            <div class="architecture-grid">
+
+                <div class="architecture-card">
+                    <div class="architecture-icon"><i data-lucide="watch"></i></div>
+                    <span>01</span>
+                    <h3>Wearable Device</h3>
+                    <p>
+                        Sensors collect health, motion and location data.
+                        The microcontroller processes information and
+                        communicates with the mobile application.
+                    </p>
+                    <small>ESP32 · MAX30102 · MPU6050 · GPS</small>
+                </div>
+
+                <div class="architecture-card">
+                    <div class="architecture-icon"><i data-lucide="smartphone"></i></div>
+                    <span>02</span>
+                    <h3>Mobile Application</h3>
+                    <p>
+                        Provides health dashboards, location monitoring,
+                        caregiver controls and emergency alert management.
+                    </p>
+                    <small>Flutter / React Native</small>
+                </div>
+
+                <div class="architecture-card">
+                    <div class="architecture-icon"><i data-lucide="cloud"></i></div>
+                    <span>03</span>
+                    <h3>Cloud Backend</h3>
+                    <p>
+                        Supports user authentication, health-record storage,
+                        data synchronisation and notification services.
+                    </p>
+                    <small>Firebase / Node.js</small>
+                </div>
+
+            </div>
+
+            <figure class="architecture-visual">
+                <img src="images/system-architecture-visual.png" alt="Illustration of the proposed wristband, mobile application and cloud connection">
+                <figcaption>Concept illustration of the proposed connected system.</figcaption>
+            </figure>
+
+            <div class="workflow">
+                <div>Wearable Sensors</div>
+                <i data-lucide="arrow-right"></i>
+                <div>Mobile Application</div>
+                <i data-lucide="arrow-right"></i>
+                <div>Cloud Services</div>
+                <i data-lucide="arrow-right"></i>
+                <div>Caregivers</div>
+            </div>
+
+        </section>
+
+
+        <!-- TECHNOLOGY -->
+        <section class="section technology-section" id="technology">
+
+            <div class="section-heading">
+                <span class="section-label">04 — TECHNOLOGY STACK</span>
+                <h2>Built with <span>engineering innovation.</span></h2>
+                <p>
+                    The following technologies are being considered
+                    for the development of the proposed system.
+                </p>
+            </div>
+
+            <div class="technology-layout">
+                <figure class="technology-photo">
+                    <img src="images/wristband-sensor-detail.png" alt="Close-up concept view of the optical sensors on the wristband underside">
+                    <figcaption>Concept view of wearable optical sensors.</figcaption>
+                </figure>
+
+                <div class="technology-grid">
+
+                <div class="technology-item">
+                    <i data-lucide="cpu"></i>
+                    <div><strong>ESP32</strong><small>Embedded Controller</small></div>
+                </div>
+
+                <div class="technology-item">
+                    <i data-lucide="heart-pulse"></i>
+                    <div><strong>MAX30102</strong><small>PPG Sensor</small></div>
+                </div>
+
+                <div class="technology-item">
+                    <i data-lucide="move-3d"></i>
+                    <div><strong>MPU6050</strong><small>Motion Sensor</small></div>
+                </div>
+
+                <div class="technology-item">
+                    <i data-lucide="smartphone"></i>
+                    <div><strong>Flutter</strong><small>Mobile Application</small></div>
+                </div>
+
+                <div class="technology-item">
+                    <i data-lucide="database"></i>
+                    <div><strong>Firebase</strong><small>Cloud Services</small></div>
+                </div>
+
+                <div class="technology-item">
+                    <i data-lucide="map"></i>
+                    <div><strong>Google Maps</strong><small>Location Services</small></div>
+                </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- TEAM -->
+        <section class="section team-section" id="team">
+
+            <div class="section-heading centered">
+                <span class="section-label">05 — OUR TEAM</span>
+                <h2>Meet the <span>team behind the project.</span></h2>
+                <p>
+                    Computer Engineering students at the University of Peradeniya.
+                </p>
+            </div>
+
+            <div class="team-grid">
+
+                <div class="team-card">
+                    <div class="avatar">AG</div>
+                    <h3>Amani Gunathilaka</h3>
+                    <p>Project Team Member</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="avatar">CH</div>
+                    <h3>Chamod Harshsna</h3>
+                    <p>Project Team Member</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="avatar">PM</div>
+                    <h3>Pasindu Madhawa</h3>
+                    <p>Project Team Member</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="avatar">DS</div>
+                    <h3>Dilan Sandeepa</h3>
+                    <p>Project Team Member</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT STATUS -->
+        <section class="project-status">
+            <span class="section-label">PROJECT DEVELOPMENT</span>
+            <h2>Building a safer tomorrow.</h2>
+            <p>
+                Currently at the proposal and initial development stage.
+                Hardware prototyping, firmware, the mobile app and system
+                evaluation are planned next steps.
+            </p>
+
+            <a href="https://github.com/Chamod-Harshana/e22-smart-health-monitoring-wristband" target="_blank"
+                rel="noopener noreferrer" class="primary-button">
+                Follow Project on GitHub
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+            <p class="health-disclaimer">
+                This project is a health and safety monitoring aid, not a replacement
+                for professional medical diagnosis or treatment. Images are concept visuals.
+            </p>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="logo">
+            <span class="logo-icon"><i data-lucide="activity"></i></span>
+            ELDERCARE
+        </a>
+
+        <p>
+            Smart Health Monitoring & Safety Wristband for Elderly People
+        </p>
+
+        <p class="copyright">
+            © 2026 Computer Engineering Project · University of Peradeniya
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
