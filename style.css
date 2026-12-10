@@ -1,12 +1,12 @@
 :root {
-    --background: #07111f;
-    --surface: #101e30;
-    --surface-light: #15263b;
-    --primary: #60a5fa;
-    --cyan: #38d9e8;
-    --text: #f1f5f9;
-    --muted: #9aabc0;
-    --border: rgba(148, 163, 184, 0.15);
+    --background: #0c0715;
+    --surface: #191229;
+    --surface-light: #241735;
+    --primary: #b99aff;
+    --cyan: #f2c45f;
+    --text: #f8f3ff;
+    --muted: #b9adc9;
+    --border: rgba(205, 174, 255, 0.16);
 }
 
 * {
@@ -48,7 +48,7 @@ button {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(7, 17, 31, 0.9);
+    background: rgba(12, 7, 21, 0.92);
     backdrop-filter: blur(18px);
     border-bottom: 1px solid var(--border);
 }
@@ -98,14 +98,14 @@ button {
 
 .nav-button,
 .primary-button {
-    background: linear-gradient(110deg, #3b82f6, #22c5d5);
-    color: #04111f;
+    background: linear-gradient(110deg, #7953b5, #e1b74f);
+    color: #160e22;
 }
 
 .nav-button:hover,
 .primary-button:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 30px rgba(56, 189, 248, .2);
+    box-shadow: 0 10px 30px rgba(242, 196, 95, .2);
 }
 
 .nav-button svg,
@@ -133,7 +133,7 @@ button {
     gap: 50px;
     overflow: hidden;
     background:
-        radial-gradient(ellipse at 85% 40%, rgba(37, 99, 235, .17), transparent 45%);
+        radial-gradient(ellipse at 85% 40%, rgba(133, 87, 190, .24), transparent 45%);
 }
 
 .eyebrow,
@@ -158,8 +158,8 @@ button {
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: #34d399;
-    box-shadow: 0 0 12px #34d399;
+    background: #f2c45f;
+    box-shadow: 0 0 12px #f2c45f;
 }
 
 .hero h1 {
@@ -171,7 +171,7 @@ button {
 
 .hero h1 span,
 .section-heading h2 span {
-    background: linear-gradient(100deg, #60a5fa, #39d9e8);
+    background: linear-gradient(100deg, #b99aff, #f2c45f);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -226,8 +226,8 @@ button {
     position: absolute;
     width: 340px;
     height: 340px;
-    background: #2563eb;
-    opacity: .16;
+    background: #8b5cf6;
+    opacity: .2;
     filter: blur(100px);
     border-radius: 50%;
 }
@@ -238,8 +238,8 @@ button {
     width: min(100%, 400px);
     height: 370px;
     border-radius: 35px;
-    border: 1px dashed rgba(96, 165, 250, .5);
-    background: linear-gradient(145deg, #142b48, #0b192b);
+    border: 1px dashed rgba(185, 154, 255, .5);
+    background: linear-gradient(145deg, #241738, #110b1e);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -270,7 +270,7 @@ button {
     align-items: center;
     gap: 12px;
     padding: 13px 17px;
-    background: #172a42;
+    background: #211831;
     border: 1px solid var(--border);
     border-radius: 13px;
     box-shadow: 0 15px 35px rgba(0, 0, 0, .3);
@@ -341,7 +341,7 @@ button {
 /* ABOUT */
 
 .about-section {
-    background: #0b192a;
+    background: #110b1e;
 }
 
 .about-grid {
@@ -421,7 +421,7 @@ button {
 .architecture-card:hover,
 .team-card:hover {
     transform: translateY(-7px);
-    border-color: rgba(56, 189, 248, .5);
+    border-color: rgba(242, 196, 95, .55);
 }
 
 .feature-icon,
@@ -439,28 +439,28 @@ button {
 }
 
 .blue {
-    background: #1e3a5f;
-    color: #60a5fa;
+    background: #282044;
+    color: #c1a6ff;
 }
 
 .purple {
-    background: #35275c;
-    color: #b69cff;
+    background: #302047;
+    color: #c9a5ff;
 }
 
 .green {
-    background: #123d39;
-    color: #4adeb5;
+    background: #382b24;
+    color: #f1c96d;
 }
 
 .orange {
-    background: #4b3224;
-    color: #fbad71;
+    background: #3a2c20;
+    color: #f4c572;
 }
 
 .feature-number {
     display: block;
-    color: #64748b;
+    color: #9b8cad;
     font-size: 11px;
     margin-bottom: 8px;
 }
@@ -478,7 +478,7 @@ button {
 /* ARCHITECTURE */
 
 .architecture-section {
-    background: #0b192a;
+    background: #110b1e;
 }
 
 .architecture-grid {
@@ -496,7 +496,7 @@ button {
 }
 
 .architecture-icon {
-    background: #183453;
+    background: #281c3c;
     color: var(--cyan);
 }
 
@@ -580,7 +580,7 @@ button {
 /* TEAM */
 
 .team-section {
-    background: #0b192a;
+    background: #110b1e;
 }
 
 .team-grid {
@@ -605,7 +605,7 @@ button {
     place-items: center;
     margin: 0 auto 20px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    background: linear-gradient(135deg, #7953b5, #e1b74f);
     color: white;
     font-size: 22px;
     font-weight: 800;
@@ -627,9 +627,9 @@ button {
     margin: 90px 10%;
     padding: 75px 30px;
     text-align: center;
-    border: 1px solid rgba(56, 189, 248, .2);
+    border: 1px solid rgba(242, 196, 95, .28);
     border-radius: 22px;
-    background: radial-gradient(circle at top, #17385a, #0d1c30 75%);
+    background: radial-gradient(circle at top, #30204c, #130d20 75%);
 }
 
 .project-status h2 {
@@ -700,7 +700,7 @@ button {
         left: 0;
         width: 100%;
         padding: 25px 6%;
-        background: #101e30;
+        background: #191229;
         flex-direction: column;
         gap: 20px;
         border-bottom: 1px solid var(--border);
@@ -799,19 +799,19 @@ button {
 ================================= */
 
 :root {
-    --navy-dark: #080D24;
-    --navy: #111A3A;
-    --navy-light: #1B2750;
+    --navy-dark: #0c0715;
+    --navy: #171025;
+    --navy-light: #241735;
 
-    --purple: #38245F;
-    --purple-light: #65469A;
-    --lavender: #A78BFA;
+    --purple: #38245f;
+    --purple-light: #7953b5;
+    --lavender: #b99aff;
 
-    --gold: #D8B95A;
-    --gold-soft: rgba(216, 185, 90, 0.35);
+    --gold: #f2c45f;
+    --gold-soft: rgba(242, 196, 95, 0.32);
 
-    --white: #F8F7FF;
-    --muted: #B9B9D0;
+    --white: #f8f3ff;
+    --muted: #b9adc9;
 }
 
 /* Main background */
@@ -823,7 +823,7 @@ body {
 /* Navigation */
 header,
 .navbar {
-    background: rgba(8, 13, 36, 0.95);
+    background: rgba(12, 7, 21, 0.95);
     border-bottom: 1px solid var(--gold-soft);
 }
 
@@ -852,7 +852,7 @@ section {
 .technology-item:hover {
     border-color: var(--gold);
     transform: translateY(-5px);
-    box-shadow: 0 8px 28px rgba(101, 70, 154, 0.25);
+    box-shadow: 0 8px 28px rgba(121, 83, 181, 0.3);
 }
 
 /* Main headings */
@@ -867,27 +867,6 @@ h3 {
 .accent,
 .logo span {
     color: var(--gold);
-}
-
-/* Buttons */
-button,
-.btn,
-.explore-btn {
-    background: linear-gradient(120deg,
-            var(--purple),
-            var(--purple-light));
-    color: var(--white);
-    border: 1px solid var(--gold);
-    border-radius: 8px;
-    transition: 0.3s ease;
-}
-
-/* Button hover */
-button:hover,
-.btn:hover,
-.explore-btn:hover {
-    background: var(--gold);
-    color: var(--navy-dark);
 }
 
 /* Paragraphs */
@@ -908,7 +887,7 @@ a:hover {
 .hero {
     background:
         radial-gradient(circle at 80% 30%,
-            rgba(101, 70, 154, 0.25),
+            rgba(121, 83, 181, 0.3),
             transparent 40%),
         var(--navy-dark);
 }
@@ -922,7 +901,7 @@ a:hover {
 
 /* Footer */
 footer {
-    background: #060A1B;
+    background: #090510;
     border-top: 1px solid var(--gold-soft);
 }
 
@@ -932,8 +911,8 @@ footer {
 .hero h1 span,
 .hero .highlight {
     background: linear-gradient(110deg,
-            #A78BFA,
-            #D8B95A);
+            #b99aff,
+            #f2c45f);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -942,29 +921,29 @@ footer {
 .hero .btn-primary,
 .hero .explore-btn {
     background: linear-gradient(120deg,
-            #38245F,
-            #65469A);
+            #38245f,
+            #7953b5);
     color: #FFFFFF;
-    border: 1px solid #D8B95A;
+    border: 1px solid #f2c45f;
 }
 
 .hero .btn-primary:hover,
 .hero .explore-btn:hover {
-    background: #D8B95A;
-    color: #080D24;
+    background: #f2c45f;
+    color: #0c0715;
 }
 
 .hero-visual,
 .hero-image {
     background: linear-gradient(145deg,
-            #111A3A,
-            #24183F);
-    border: 1px solid rgba(216, 185, 90, 0.55);
+            #171025,
+            #2a1b3d);
+    border: 1px solid rgba(242, 196, 95, 0.55);
 }
 
 .hero-visual i,
 .hero-image i {
-    color: #D8B95A;
+    color: #f2c45f;
 }
 
 .wristband-image {
@@ -994,7 +973,7 @@ footer {
     gap: 0;
     border: 1px solid var(--gold-soft);
     border-radius: 25px;
-    background: #10152e;
+    background: #151020;
     box-shadow: 0 25px 80px rgba(0, 0, 0, .35);
 }
 
@@ -1011,7 +990,7 @@ footer {
 .about-photo figcaption,
 .architecture-visual figcaption,
 .technology-photo figcaption {
-    color: #c9c5dc;
+    color: #d0c4df;
     font-size: 11px;
     line-height: 1.5;
 }
@@ -1022,7 +1001,7 @@ footer {
     left: 0;
     right: 0;
     padding: 20px 14px 12px;
-    background: linear-gradient(transparent, rgba(7, 10, 28, .9));
+    background: linear-gradient(transparent, rgba(12, 7, 21, .92));
     text-align: center;
 }
 
@@ -1037,7 +1016,7 @@ footer {
     overflow: hidden;
     border: 1px solid var(--gold-soft);
     border-radius: 18px;
-    background: linear-gradient(145deg, #111a3a, #24183f);
+    background: linear-gradient(145deg, #171025, #2a1b3d);
 }
 
 .about-photo img {
@@ -1090,7 +1069,7 @@ footer {
     overflow: hidden;
     border: 1px solid var(--gold-soft);
     border-radius: 20px;
-    background: radial-gradient(ellipse at center, #21183f, #0c122e 72%);
+    background: radial-gradient(ellipse at center, #2a1b3d, #100a1a 72%);
 }
 
 .architecture-visual img {
@@ -1107,7 +1086,7 @@ footer {
 .health-disclaimer {
     max-width: 720px;
     margin: 22px auto 0 !important;
-    color: #a7a5bc !important;
+    color: #b9adc9 !important;
     font-size: 12px;
 }
 
